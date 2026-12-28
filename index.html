@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>ബംബർ കൂപ്പൺ</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="lottery.css?v=9">
+</head>
+<body>
+<main class="wrap" id="lottery"></main>
+<script src="lottery.js?v=9"></script>
+<script>
+// Paste your Apps Script web app URL here (Deploy → Manage deployments → Web app URL, ends in /exec).
+var API_URL = "https://script.google.com/macros/s/AKfycbwGw5hdv94x71UFCHoSE1ElI6HtYVI3xRVMPapwN5gmTDGfzA4bxnSbI70qsNq84HfB/exec";
+
+Lottery.init({
+  mount: document.getElementById('lottery'),
+  backend: API_URL ? Lottery.remote(API_URL) : null,
+  org: 'കുറ്റൂർ ശ്രീ മൈലഞ്ചേരി പുതിയ ഭഗവതി ക്ഷേത്രം', storageKey: 'coupon-lottery-me-v3', notice: 'Notice: This page only lets you choose a card number. It does not collect any money or payment details. Coupon prices, sales, prizes and the draw are managed entirely by the കുറ്റൂർ ശ്രീ മൈലഞ്ചേരി പുതിയ ഭഗവതി ക്ഷേത്രം ആഘോഷകമ്മിറ്റി (temple festival committee), which is fully responsible for them. Please contact the committee for any questions.',
+  banner: { src: 'coupon-banner.jpg?v=2', alt: 'കുറ്റൂർ ശ്രീ മൈലഞ്ചേരി പുതിയ ഭഗവതി ക്ഷേത്രം ആഘോഷകമ്മിറ്റി ബംബർ കൂപ്പൺ. Prizes: 1st scooter, 2nd fridge, 3rd TV, 4th mobile phone, 5th washing machine, 6th 2 smart watches, 7th 5 electric kettles, 8th 5 pressure cookers. Draw: 30 January 2027, 8 pm.' }
+});
+</script>
+</body>
+</html>
